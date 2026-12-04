@@ -1,3 +1,7 @@
+Version description:
+ - The version in the main branch of the repository works seamlessly across web and android devices and has all the normal features **except for advertisements**
+ - 
+
 How to run the code  
  - Download Flutter and Dart Libraries: https://docs.flutter.dev/install https://dart.dev/get-dart
  - Download and unzip files into an IDE   
@@ -16,3 +20,7 @@ Url: https://developer.android.com/studio
 
 Once you install the android dev app included is an android emulator, once the emulator is installed if you run/open the emulated android platform and run the flutter
  application it should open in the android view.  
+
+Running on android:
+Download the apk file onto the select android device, usual devices prompt for scanning and download accept both, your device should load the project
+as an executable app onto your phone automatically after this. 
