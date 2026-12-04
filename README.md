@@ -1,6 +1,6 @@
 Version description:
  - The version in the main branch of the repository works seamlessly across web and android devices and has all the normal features **except for advertisements**
- - 
+ - The side version has advertisements however **does not work on anything but emulators**
 
 How to run the code  
  - Download Flutter and Dart Libraries: https://docs.flutter.dev/install https://dart.dev/get-dart
