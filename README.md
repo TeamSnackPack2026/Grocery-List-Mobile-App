@@ -6,7 +6,7 @@ How to run the code
  - Run the application with the command **flutter run**  
 <br>
 
-Running this an an emulator  
+Running this in an emulator  
 So some small info, to develop/run the app on a specific platform easily via using a emulator, apparently to do so for android you need the Android Studio application
 in which can only be done on windows platforms and for ios you can only do it via the ios studio emulator which can only be done on mac so I am just doing it on android currently.  
 
