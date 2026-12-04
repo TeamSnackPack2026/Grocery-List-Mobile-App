@@ -1,6 +1,6 @@
 How to run the code  
- - Download Flutter and Dart Libraries
- - Download and unzip files into an IDE  
+ - Download Flutter and Dart Libraries: https://docs.flutter.dev/install https://dart.dev/get-dart
+ - Download and unzip files into an IDE   
  - In a terminal run **flutter pub get** this should download all the needed dependencies from the pubsec yaml file  
  - If the above terminal inputs outputs an error about flutter not being the correct version just run **flutter upgrade** and rerun the above command if needed  
  - Run the application with the command **flutter run**  
