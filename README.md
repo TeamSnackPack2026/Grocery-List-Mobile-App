@@ -22,5 +22,5 @@ Once you install the android dev app included is an android emulator, once the e
  application it should open in the android view.  
 
 Running on android:
-Download the apk file onto the select android device, usual devices prompt for scanning and download accept both, your device should load the project
+Download the apk file from the releases section of the repository onto the select android device, usual devices prompt for scanning and download accept both, your device should load the project
 as an executable app onto your phone automatically after this. 
